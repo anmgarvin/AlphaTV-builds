@@ -1,7 +1,7 @@
 {
-  "code": 9,
-  "name": "2.1",
-  "file": "AlphaTV-2.1.apk",
-  "sha256": "754930830494a2795b6f5098b8cb80934b28c3544c25e23564e2fe8e6dce459e",
-  "notes": "Set up by scanning a QR code. Live TV opens on your channel groups. New has a Popular section. Also new: What's on tonight, and using your phone as a remote (in Settings). Updating from 2.0 keeps your accounts, favorites and history; older versions start fresh."
+  "code": 10,
+  "name": "2.2",
+  "file": "AlphaTV-2.2.apk",
+  "sha256": "38aca46bd41ae59cf4626af1a5f53f9f491c437bb89c579d993e20722a57c5c5",
+  "notes": "Back up your sources, favorites and settings with your phone, and restore them on any TV (in Settings). Get reminders for coming shows from the guide. When a channel is down, AlphaTV tries another copy of it. Updating from 2.0 or 2.1 keeps your accounts, favorites and history; older versions start fresh."
 }
