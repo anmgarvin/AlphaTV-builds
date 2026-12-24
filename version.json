@@ -1,7 +1,7 @@
 {
-  "code": 10,
-  "name": "2.2",
-  "file": "AlphaTV-2.2.apk",
-  "sha256": "38aca46bd41ae59cf4626af1a5f53f9f491c437bb89c579d993e20722a57c5c5",
-  "notes": "Back up your sources, favorites and settings with your phone, and restore them on any TV (in Settings). Get reminders for coming shows from the guide. When a channel is down, AlphaTV tries another copy of it. Updating from 2.0 or 2.1 keeps your accounts, favorites and history; older versions start fresh."
+  "code": 13,
+  "name": "2.3.2",
+  "file": "AlphaTV-2.3.2.apk",
+  "sha256": "4105bc47f8717edb0a7e88406410a51f19e870f18694926c74ff98619e769405",
+  "notes": "Profiles for the whole family, also for kids. My teams finds your games in the TV guide. Voice search. Up to five channels at once. Trending lists and movie details from TMDB, which looks up the titles you open (you can turn it off in Settings). Updating from 2.0 or later keeps your accounts, favorites and history."
 }
