@@ -1,7 +1,7 @@
 {
-  "code": 14,
-  "name": "2.3.3",
-  "file": "AlphaTV-2.3.3.apk",
-  "sha256": "97669d562505128c7b5f90aeac1c9ae91d737dd4303cce68a97e4d848beb3aae",
-  "notes": "Fixes the app freezing while movie lists load. New since 2.2: profiles for the whole family, also for kids. My teams finds your games in the TV guide. Voice search. Up to five channels at once. Trending lists and movie details from TMDB, which looks up the titles you open (you can turn it off in Settings). Updating from 2.0 or later keeps your accounts, favorites and history."
+  "code": 16,
+  "name": "2.3.5",
+  "file": "AlphaTV-2.3.5.apk",
+  "sha256": "e1b5ab49d7b52f52895a0fca419387c444a7d6983d8a4ca2f7a22ad63b9c0f64",
+  "notes": "A new logo. Movie pages show the story in large letters. Live TV shows full channel names, without numbers or USA in front. Popular finds more of this week's hits. Updating from 2.0 or later keeps your accounts, favorites and history."
 }
