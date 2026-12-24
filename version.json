@@ -1,7 +1,7 @@
 {
-  "code": 8,
-  "name": "2.0",
-  "file": "AlphaTV-2.0.apk",
-  "sha256": "4abf912cf65104650c8a50676f9e73a2423d58124bf8af346f0cd4d1b0ee08dc",
-  "notes": "AlphaTV is now an open player: add your own Xtream login, M3U link or file. This update removes the saved login, favorites and history from earlier versions."
+  "code": 9,
+  "name": "2.1",
+  "file": "AlphaTV-2.1.apk",
+  "sha256": "754930830494a2795b6f5098b8cb80934b28c3544c25e23564e2fe8e6dce459e",
+  "notes": "Set up by scanning a QR code. Live TV opens on your channel groups. New has a Popular section. Also new: What's on tonight, and using your phone as a remote (in Settings). Updating from 2.0 keeps your accounts, favorites and history; older versions start fresh."
 }
