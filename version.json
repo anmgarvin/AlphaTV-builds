@@ -1,7 +1,7 @@
 {
-  "code": 26,
-  "name": "3.2",
-  "file": "AlphaTV-3.2.apk",
-  "sha256": "1ea00f48a4fb40edb3b0d397566912ec741072688ffa6b363728ba0dadf858bf",
-  "notes": "Make Home your own: move or hide its sections, for each profile. Home now starts with the channels you watched last, then what you can resume."
+  "code": 27,
+  "name": "3.3",
+  "file": "AlphaTV-3.3.apk",
+  "sha256": "90de63e6f1cf8baaf3294a335a5697420403e1931f72a0fd098d57368ae70b40",
+  "notes": "The TV guide keeps itself filled: it updates while you watch, copes with errors in a provider's guide, and asks for more when a channel's guide ends too soon."
 }
