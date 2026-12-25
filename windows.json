@@ -1,7 +1,7 @@
 {
-  "code": 1,
-  "name": "2.3.5",
-  "file": "AlphaTV-Setup-2.3.5.exe",
-  "sha256": "8901e9b9c44f2f2281cf4a184526a9b7a2ba8af8ccd5d68433a0d6eb5c3b8dbe",
-  "notes": "First test version for Windows."
+  "code": 2,
+  "name": "2.9",
+  "file": "AlphaTV-Setup-2.9.exe",
+  "sha256": "ad3156f442eabce225d54135dfdc02370c87ab67dc9dca870dbb0f22958c8e0e",
+  "notes": "Sync with your TVs and phones over home Wi-Fi or Google, add a TiviMate backup, online subtitles, provider health and a black theme. Your sources, favorites and history stay."
 }
