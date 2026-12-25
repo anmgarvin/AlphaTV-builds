@@ -1,7 +1,7 @@
 {
-  "code": 21,
-  "name": "2.8",
-  "file": "AlphaTV-2.8.apk",
-  "sha256": "8b4b4470b7e57803cdd1b95d84829a0b3c8934ef65ddc28cd3729dca5a507ebe",
-  "notes": "Move over from TiviMate: open Restore a backup and choose your .tmb file. It adds your playlists, favorites, resume points and hidden or locked groups, removes nothing, and tells you what it couldn't find. Updating from 2.0 or later keeps your accounts, favorites and history."
+  "code": 22,
+  "name": "2.8.1",
+  "file": "AlphaTV-2.8.1.apk",
+  "sha256": "ccae11ede4f6ebd46ea6857c01530d4033c9c1227417d51dcc15f9b54ce04402",
+  "notes": "TiviMate backups from version 5.1 can be read now too: open Restore a backup and choose your .tmb file. It adds your playlists, favorites, resume points and hidden or locked groups, and removes nothing. Updating from 2.0 or later keeps your accounts, favorites and history."
 }
