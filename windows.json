@@ -1,7 +1,7 @@
 {
-  "code": 3,
-  "name": "3.0",
-  "file": "AlphaTV-Setup-3.0.exe",
-  "sha256": "e2a3542cb2b5d6d735f9825fbf19e01f610f0f5b1001cdf27ff38b06c4f6331a",
-  "notes": "Download movies and series to any folder or drive, a new Tonight page with large cards that change each time, and a softer selection color."
+  "code": 4,
+  "name": "3.1",
+  "file": "AlphaTV-Setup-3.1.exe",
+  "sha256": "4661157fa6c7407e5ac310f797b32abc3f7e89929cc14476ae7fd7aaf372ec08",
+  "notes": "Syncing now works over your home Wi-Fi only, with no account. Google sync has been removed; everything on your devices stays."
 }

@@ -1,7 +1,7 @@
 {
-  "code": 24,
-  "name": "3.0",
-  "file": "AlphaTV-3.0.apk",
-  "sha256": "ea4657bfdce06b9f0c6e3cc6b014c8b4a28fa4b6f54bcb33cf965a664f748184",
-  "notes": "Download movies and series to the device or a USB drive, a new Tonight page with large cards that change each time, and a softer selection color."
+  "code": 25,
+  "name": "3.1",
+  "file": "AlphaTV-3.1.apk",
+  "sha256": "dd3d7d6e69fb36c03a15a80a85c6556e2623df8823ffb98bbe56fe7d85f100e4",
+  "notes": "Syncing now works over your home Wi-Fi only, with no account. Google sync has been removed; everything on your devices stays."
 }
