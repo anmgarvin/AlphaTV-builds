@@ -1,7 +1,7 @@
 {
-  "code": 17,
-  "name": "2.4",
-  "file": "AlphaTV-2.4.apk",
-  "sha256": "45731262330d0ff33b1dfc47f66dfe54de65bb201da5467b436910466e0f64c9",
-  "notes": "Record channels to a USB drive or the device, now or from the guide. Pause and rewind live TV. Smoother picture: the TV's refresh rate follows what you watch. A black theme in Settings. Updating from 2.0 or later keeps your accounts, favorites and history."
+  "code": 18,
+  "name": "2.5",
+  "file": "AlphaTV-2.5.apk",
+  "sha256": "12d47c79f9c5edabceef6e7e0cde727721815ed6f6fa1d49ccfe68e72e41040e",
+  "notes": "Record every new episode of a series, or every game of your team. Closed captions and more subtitles, with size, color and timing, and an online search with your own free key. Play on the TV what you choose in AlphaTV on your phone. A provider health page in Settings. Updating from 2.0 or later keeps your accounts, favorites and history."
 }
