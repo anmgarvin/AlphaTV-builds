@@ -1,7 +1,7 @@
 {
-  "code": 22,
-  "name": "2.8.1",
-  "file": "AlphaTV-2.8.1.apk",
-  "sha256": "ccae11ede4f6ebd46ea6857c01530d4033c9c1227417d51dcc15f9b54ce04402",
-  "notes": "TiviMate backups from version 5.1 can be read now too: open Restore a backup and choose your .tmb file. It adds your playlists, favorites, resume points and hidden or locked groups, and removes nothing. Updating from 2.0 or later keeps your accounts, favorites and history."
+  "code": 23,
+  "name": "2.9",
+  "file": "AlphaTV-2.9.apk",
+  "sha256": "b1546aaa5a914062f33c1f19e79ee704c416a5d8ac95d4684034fb8fe6991428",
+  "notes": "Sync all your TVs and phones over home Wi-Fi: add as many as you like in Settings, Sync across devices, Home Wi-Fi. TVs sync with each other, and your phone carries changes between TVs that are never on together. Devices that already sync stay connected. Updating from 2.0 or later keeps your accounts, favorites and history."
 }
