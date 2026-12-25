@@ -1,7 +1,7 @@
 {
-  "code": 19,
-  "name": "2.6",
-  "file": "AlphaTV-2.6.apk",
-  "sha256": "e62e96bac0e6a10b6d6e8b561631d3f46f06c84bd2595919d417a6907b8f1b43",
-  "notes": "Sync across devices with your Google account: favorites, history, profiles, teams, reminders and settings. Set up a new device with a passphrase instead of typing your login. Choose which device records a series. Turn it on in Settings, Sync across devices. Updating from 2.0 or later keeps your accounts, favorites and history."
+  "code": 20,
+  "name": "2.7",
+  "file": "AlphaTV-2.7.apk",
+  "sha256": "ab35775b8d9a570b5ca4cfb1c997f4f07c49d6fe164d17e90611f978a9dd04fc",
+  "notes": "Sync at home over Wi-Fi, without an account: favorites, history, profiles, teams, reminders and settings match on your TV and phone. A new device gets your sources without typing. Turn it on in Settings, Sync across devices, Home Wi-Fi. Works together with Google sync. Updating from 2.0 or later keeps your accounts, favorites and history."
 }
