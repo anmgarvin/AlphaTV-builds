@@ -1,7 +1,7 @@
 {
-  "code": 18,
-  "name": "2.5",
-  "file": "AlphaTV-2.5.apk",
-  "sha256": "12d47c79f9c5edabceef6e7e0cde727721815ed6f6fa1d49ccfe68e72e41040e",
-  "notes": "Record every new episode of a series, or every game of your team. Closed captions and more subtitles, with size, color and timing, and an online search with your own free key. Play on the TV what you choose in AlphaTV on your phone. A provider health page in Settings. Updating from 2.0 or later keeps your accounts, favorites and history."
+  "code": 19,
+  "name": "2.6",
+  "file": "AlphaTV-2.6.apk",
+  "sha256": "e62e96bac0e6a10b6d6e8b561631d3f46f06c84bd2595919d417a6907b8f1b43",
+  "notes": "Sync across devices with your Google account: favorites, history, profiles, teams, reminders and settings. Set up a new device with a passphrase instead of typing your login. Choose which device records a series. Turn it on in Settings, Sync across devices. Updating from 2.0 or later keeps your accounts, favorites and history."
 }
