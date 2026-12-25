@@ -1,7 +1,7 @@
 {
-  "code": 4,
-  "name": "3.1",
-  "file": "AlphaTV-Setup-3.1.exe",
-  "sha256": "4661157fa6c7407e5ac310f797b32abc3f7e89929cc14476ae7fd7aaf372ec08",
-  "notes": "Syncing now works over your home Wi-Fi only, with no account. Google sync has been removed; everything on your devices stays."
+  "code": 5,
+  "name": "3.2",
+  "file": "AlphaTV-Setup-3.2.exe",
+  "sha256": "b7eb2105e4ae151be5dec6fd9b1b1b9dd9ad08161e18c50ce677b3fc033e93c2",
+  "notes": "Make Home your own: move or hide its sections, for each profile. Home now starts with the channels you watched last, then what you can resume."
 }
