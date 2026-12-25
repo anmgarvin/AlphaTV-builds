@@ -1,7 +1,7 @@
 {
-  "code": 20,
-  "name": "2.7",
-  "file": "AlphaTV-2.7.apk",
-  "sha256": "ab35775b8d9a570b5ca4cfb1c997f4f07c49d6fe164d17e90611f978a9dd04fc",
-  "notes": "Sync at home over Wi-Fi, without an account: favorites, history, profiles, teams, reminders and settings match on your TV and phone. A new device gets your sources without typing. Turn it on in Settings, Sync across devices, Home Wi-Fi. Works together with Google sync. Updating from 2.0 or later keeps your accounts, favorites and history."
+  "code": 21,
+  "name": "2.8",
+  "file": "AlphaTV-2.8.apk",
+  "sha256": "8b4b4470b7e57803cdd1b95d84829a0b3c8934ef65ddc28cd3729dca5a507ebe",
+  "notes": "Move over from TiviMate: open Restore a backup and choose your .tmb file. It adds your playlists, favorites, resume points and hidden or locked groups, removes nothing, and tells you what it couldn't find. Updating from 2.0 or later keeps your accounts, favorites and history."
 }
