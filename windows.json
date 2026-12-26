@@ -1,7 +1,7 @@
 {
-  "code": 7,
-  "name": "3.4",
-  "file": "AlphaTV-Setup-3.4.exe",
-  "sha256": "bb2203db4a49939f1517a2d75f1eda964563ed7607ce2601039a214eb76e82a9",
-  "notes": "New to AlphaTV? A short walkthrough now helps you add your first source and find your way around. Open it any time from Settings."
+  "code": 8,
+  "name": "3.5",
+  "file": "AlphaTV-Setup-3.5.exe",
+  "sha256": "3ef4edcf12cfeeb5c2878dfb2b80582f5a2568e4c5fad701ac6f922a2b440b0b",
+  "notes": "Locked groups close again when you leave the app, series start at season 1 and continue where you left off, and search finds names with accents. A dropped connection no longer skips to the next episode, and more bugs are fixed."
 }
