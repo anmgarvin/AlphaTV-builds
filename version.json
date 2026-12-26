@@ -1,7 +1,7 @@
 {
-  "code": 29,
-  "name": "3.5",
-  "file": "AlphaTV-3.5.apk",
-  "sha256": "6f9709870d91dfe8380651a9e32d955c2ff93b67680fa7f3834447b295e968e9",
-  "notes": "Locked groups close again when you leave the app, series start at season 1 and continue where you left off, and search finds names with accents. Playback also resumes after another app briefly uses the sound, and more bugs are fixed."
+  "code": 30,
+  "name": "3.6",
+  "file": "AlphaTV-3.6.apk",
+  "sha256": "0de33dc3cea445f6557f1a5f03cd62c327391b16032e5dc4eaa0ed0a8f42c269",
+  "notes": "Rewind in the guide goes back to past programmes, paused channels stay paused after a dropped connection, and catch-up can be skipped through on more providers. Backups now include planned recordings, M3U lists work with more providers, and more bugs are fixed."
 }

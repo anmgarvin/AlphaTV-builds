@@ -2,7 +2,7 @@
 
 A TV player for Android TV, Fire TV and Android phones (Android 6 or later). Install [`AlphaTV.apk`](AlphaTV.apk). Installed apps offer new versions by themselves.
 
-For Windows 10 and 11 (64-bit) there is [`AlphaTV-Setup-3.5.exe`](windows/AlphaTV-Setup-3.5.exe). It isn't signed, so Windows may ask first: choose **More info**, then **Run anyway**.
+For Windows 10 and 11 (64-bit) there is [`AlphaTV-Setup-3.6.exe`](windows/AlphaTV-Setup-3.6.exe). It isn't signed, so Windows may ask first: choose **More info**, then **Run anyway**.
 
 AlphaTV comes with no channels, movies or series, and isn't connected to any TV service. You add your own sources: an Xtream login, an M3U link or an M3U file. Only add sources you have the right to watch.
 

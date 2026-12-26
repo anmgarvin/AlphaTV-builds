@@ -1,7 +1,7 @@
 {
-  "code": 8,
-  "name": "3.5",
-  "file": "AlphaTV-Setup-3.5.exe",
-  "sha256": "3ef4edcf12cfeeb5c2878dfb2b80582f5a2568e4c5fad701ac6f922a2b440b0b",
-  "notes": "Locked groups close again when you leave the app, series start at season 1 and continue where you left off, and search finds names with accents. A dropped connection no longer skips to the next episode, and more bugs are fixed."
+  "code": 9,
+  "name": "3.6",
+  "file": "AlphaTV-Setup-3.6.exe",
+  "sha256": "b8376d9911ef6ea3c10b34ffd229633400444eaf4bee1aa08458d129690912bb",
+  "notes": "Paused streams stay paused after a dropped connection, catch-up can be skipped through on more providers, and a changed guide link loads right away. M3U lists work with more providers, updates always install the newest version, and more bugs are fixed."
 }
