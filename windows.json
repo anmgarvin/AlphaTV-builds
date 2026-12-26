@@ -1,7 +1,7 @@
 {
-  "code": 11,
-  "name": "3.8",
-  "file": "AlphaTV-Setup-3.8.exe",
-  "sha256": "6df8809a7a84735e721e3436bf43c51414c9ad5f4819e1d8c2ca130a67e79656",
-  "notes": "Several channels at once run more smoothly: small pictures use a lighter copy when your provider has one, and a picture that stutters switches by itself. Choose the quality for each picture, or for all in Settings."
+  "code": 12,
+  "name": "3.9",
+  "file": "AlphaTV-Setup-3.9.exe",
+  "sha256": "cb0108f02fde8c737f7b3d995fc9b6e33219e338de2c298f1df87009da912e95",
+  "notes": "See what time a movie or episode will end: under the clock while you watch, on its details page before you start, and on your phone when it plays on the TV."
 }

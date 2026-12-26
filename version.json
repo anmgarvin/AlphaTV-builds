@@ -1,7 +1,7 @@
 {
-  "code": 32,
-  "name": "3.8",
-  "file": "AlphaTV-3.8.apk",
-  "sha256": "bc2a20ae1eba7f2fd88f5db40a0874dad4489bd1decdefaba62067b92d51421a",
-  "notes": "Several channels at once run more smoothly: small pictures use a lighter copy when your provider has one, and a picture that stutters switches by itself. Choose the quality for each picture, or for all in Settings."
+  "code": 33,
+  "name": "3.9",
+  "file": "AlphaTV-3.9.apk",
+  "sha256": "4d0ee6ee2222aa69b462c381555448ca8f4ac46b00a297e88ef98bf3149a7977",
+  "notes": "See what time a movie or episode will end: under the clock while you watch, on its details page before you start, and on your phone when it plays on the TV."
 }
