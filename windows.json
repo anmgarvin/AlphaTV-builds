@@ -1,7 +1,7 @@
 {
-  "code": 10,
-  "name": "3.7",
-  "file": "AlphaTV-Setup-3.7.exe",
-  "sha256": "24b56c851f08f0146fad6dd1daf5eacfbcd302246d200bc20b3074f55e724ca9",
-  "notes": "Hide, rename and move channels, and make your own lists. Settings are in groups that open and close, and a crash leaves a private report you can choose to share."
+  "code": 11,
+  "name": "3.8",
+  "file": "AlphaTV-Setup-3.8.exe",
+  "sha256": "6df8809a7a84735e721e3436bf43c51414c9ad5f4819e1d8c2ca130a67e79656",
+  "notes": "Several channels at once run more smoothly: small pictures use a lighter copy when your provider has one, and a picture that stutters switches by itself. Choose the quality for each picture, or for all in Settings."
 }
