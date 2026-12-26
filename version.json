@@ -1,7 +1,7 @@
 {
-  "code": 27,
-  "name": "3.3",
-  "file": "AlphaTV-3.3.apk",
-  "sha256": "90de63e6f1cf8baaf3294a335a5697420403e1931f72a0fd098d57368ae70b40",
-  "notes": "The TV guide keeps itself filled: it updates while you watch, copes with errors in a provider's guide, and asks for more when a channel's guide ends too soon."
+  "code": 28,
+  "name": "3.4",
+  "file": "AlphaTV-3.4.apk",
+  "sha256": "323cf9c6085713c4317a671881afac75157b6857c774b6f3f7e8bfc9d0f47dc9",
+  "notes": "New to AlphaTV? A short walkthrough now helps you add your first source and find your way around. Open it any time from Settings."
 }

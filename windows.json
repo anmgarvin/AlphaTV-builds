@@ -1,7 +1,7 @@
 {
-  "code": 6,
-  "name": "3.3",
-  "file": "AlphaTV-Setup-3.3.exe",
-  "sha256": "9cb9ae02501e86bfee8d5911fbf8a78e921018372b4145407d3c382082ba5f2c",
-  "notes": "The TV guide keeps itself filled: it updates while you watch, copes with errors in a provider's guide, and asks for more when a channel's guide ends too soon."
+  "code": 7,
+  "name": "3.4",
+  "file": "AlphaTV-Setup-3.4.exe",
+  "sha256": "bb2203db4a49939f1517a2d75f1eda964563ed7607ce2601039a214eb76e82a9",
+  "notes": "New to AlphaTV? A short walkthrough now helps you add your first source and find your way around. Open it any time from Settings."
 }
