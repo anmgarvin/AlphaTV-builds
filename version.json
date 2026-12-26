@@ -1,7 +1,7 @@
 {
-  "code": 30,
-  "name": "3.6",
-  "file": "AlphaTV-3.6.apk",
-  "sha256": "0de33dc3cea445f6557f1a5f03cd62c327391b16032e5dc4eaa0ed0a8f42c269",
-  "notes": "Rewind in the guide goes back to past programmes, paused channels stay paused after a dropped connection, and catch-up can be skipped through on more providers. Backups now include planned recordings, M3U lists work with more providers, and more bugs are fixed."
+  "code": 31,
+  "name": "3.7",
+  "file": "AlphaTV-3.7.apk",
+  "sha256": "21d4367b221bca684c11f5bad244a7cd1d00ae790d30bef052afd34e931c551b",
+  "notes": "Hide, rename and move channels, and make your own lists. Settings are in groups that open and close. Unfinished movies and episodes show on the TV's own home screen, and a crash leaves a private report you can choose to share."
 }

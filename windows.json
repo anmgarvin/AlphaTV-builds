@@ -1,7 +1,7 @@
 {
-  "code": 9,
-  "name": "3.6",
-  "file": "AlphaTV-Setup-3.6.exe",
-  "sha256": "b8376d9911ef6ea3c10b34ffd229633400444eaf4bee1aa08458d129690912bb",
-  "notes": "Paused streams stay paused after a dropped connection, catch-up can be skipped through on more providers, and a changed guide link loads right away. M3U lists work with more providers, updates always install the newest version, and more bugs are fixed."
+  "code": 10,
+  "name": "3.7",
+  "file": "AlphaTV-Setup-3.7.exe",
+  "sha256": "24b56c851f08f0146fad6dd1daf5eacfbcd302246d200bc20b3074f55e724ca9",
+  "notes": "Hide, rename and move channels, and make your own lists. Settings are in groups that open and close, and a crash leaves a private report you can choose to share."
 }
