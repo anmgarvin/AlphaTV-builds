@@ -1,7 +1,7 @@
 {
-  "code": 34,
-  "name": "4.0",
-  "file": "CouchLight-4.0.apk",
-  "sha256": "53260309a62f0a7dfbdc0b3f4bfc583c3fb8afd3f0ce825587a8f57ff06a821a",
-  "notes": "AlphaTV is now called CouchLight, with a new logo. Your sources, favorites, history and settings stay as they are."
+  "code": 36,
+  "name": "4.1.1",
+  "file": "CouchLight-4.1.1.apk",
+  "sha256": "1d6e9cbae4fbdb860d10747c6ba2cbded1657b63fd7896f8726b7175b8bbd421",
+  "notes": "Press OK while watching live TV to see your last 15 channels. Press OK twice to jump back to the one before. Also a fix for TVs that still show the old AlphaTV picture on the home screen."
 }

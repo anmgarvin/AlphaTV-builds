@@ -1,7 +1,7 @@
 {
-  "code": 13,
-  "name": "4.0",
-  "file": "CouchLight-Setup-4.0.exe",
-  "sha256": "8da0a217f6d4d337f79a4cacc871a32659ed049a960a6fc134b9761d05cefe7b",
-  "notes": "AlphaTV is now called CouchLight, with a new logo. Your sources, favorites, history and settings stay as they are."
+  "code": 14,
+  "name": "4.1",
+  "file": "CouchLight-Setup-4.1.exe",
+  "sha256": "3fb67ce65e30f548d8f237283cb74b0b20f4dca249b81386f12ffc193ac9f89f",
+  "notes": "Press Enter while watching live TV to see your last 15 channels. Press Enter twice to jump back to the one before."
 }
