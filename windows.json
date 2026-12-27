@@ -1,7 +1,7 @@
 {
-  "code": 12,
-  "name": "3.9",
-  "file": "AlphaTV-Setup-3.9.exe",
-  "sha256": "cb0108f02fde8c737f7b3d995fc9b6e33219e338de2c298f1df87009da912e95",
-  "notes": "See what time a movie or episode will end: under the clock while you watch, on its details page before you start, and on your phone when it plays on the TV."
+  "code": 13,
+  "name": "4.0",
+  "file": "CouchLight-Setup-4.0.exe",
+  "sha256": "8da0a217f6d4d337f79a4cacc871a32659ed049a960a6fc134b9761d05cefe7b",
+  "notes": "AlphaTV is now called CouchLight, with a new logo. Your sources, favorites, history and settings stay as they are."
 }
