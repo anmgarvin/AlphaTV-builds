@@ -1,7 +1,7 @@
 {
-  "code": 14,
-  "name": "4.1",
-  "file": "CouchLight-Setup-4.1.exe",
-  "sha256": "3fb67ce65e30f548d8f237283cb74b0b20f4dca249b81386f12ffc193ac9f89f",
-  "notes": "Press Enter while watching live TV to see your last 15 channels. Press Enter twice to jump back to the one before."
+  "code": 15,
+  "name": "4.1.2",
+  "file": "CouchLight-Setup-4.1.2.exe",
+  "sha256": "1dc3c5bd2f756a037750e33bc8dbde381191d06ce8a17c3f3113f93eb840d587",
+  "notes": "Smoother live TV: when a channel struggles, the app now helps it along by itself, and loading the guide gives way to the picture."
 }

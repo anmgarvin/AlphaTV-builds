@@ -1,7 +1,7 @@
 {
-  "code": 36,
-  "name": "4.1.1",
-  "file": "CouchLight-4.1.1.apk",
-  "sha256": "1d6e9cbae4fbdb860d10747c6ba2cbded1657b63fd7896f8726b7175b8bbd421",
-  "notes": "Press OK while watching live TV to see your last 15 channels. Press OK twice to jump back to the one before. Also a fix for TVs that still show the old AlphaTV picture on the home screen."
+  "code": 37,
+  "name": "4.1.2",
+  "file": "CouchLight-4.1.2.apk",
+  "sha256": "2bf5760a9853463ebdcea1a21d21a4761e72e517eb9ef0048c70bc247ab8f8cb",
+  "notes": "Smoother live TV: when a channel struggles, the app now helps it along by itself, and loading the guide gives way to the picture."
 }
